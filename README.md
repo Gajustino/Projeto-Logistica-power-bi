@@ -35,7 +35,6 @@ Criar um dashboard interativo para monitorar indicadores logísticos e apoiar a 
 - Faturamento e lucro por transportadora.  
 - Lucro por segmento de cliente.  
 - Lucro mensal detalhado.  
-![Página 1](img/pagina1.png)  
 
 ---
 
@@ -44,8 +43,7 @@ Criar um dashboard interativo para monitorar indicadores logísticos e apoiar a 
 - Entregas no prazo vs. entregas em atraso.  
 - Tabela operacional por UF: entregas, atrasos, in full e desvios.  
 - Índice volumétrico (gauge) com meta 1,00.  
-- Volumes movimentados por segmento de cliente.  
-![Página 2](img/pagina2.png)  
+- Volumes movimentados por segmento de cliente.   
 
 ---
 
@@ -53,8 +51,7 @@ Criar um dashboard interativo para monitorar indicadores logísticos e apoiar a 
 - Faturamento total, lucro, custo e receita por kg.  
 - Spread por kg detalhado por transportadora e segmento de cliente.  
 - Análise sankey: transportadora → região → segmento de cliente.  
-- Faturamento mensal por ano.  
-![Página 3](img/pagina3.png)  
+- Faturamento mensal por ano.   
 
 ---
 
